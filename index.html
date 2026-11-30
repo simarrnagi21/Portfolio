@@ -206,13 +206,6 @@ mark.hl span:nth-child(2) { --i: 1; } mark.hl span:nth-child(3) { --i: 2; } mark
 .covers > li:first-child .cover-meta h3 { font-size: clamp(2.2rem, 4vw, 3.6rem); }
 .cover-btn .view { display: inline-flex; gap: 10px; align-items: center; font: 500 .7rem/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; }
 .cover-btn:hover .cover-meta h3 { color: var(--wine); }
-.more { margin-top: clamp(70px, 9vw, 110px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 24px 48px; }
-.more h3 { margin: 0; font: italic 400 2.1rem/1 var(--serif); }
-.more ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 48px; }
-.more li { break-inside: avoid; border-bottom: 1px solid var(--line); }
-.more a { display: flex; justify-content: space-between; gap: 12px; padding: 13px 0; text-decoration: none; font-size: 1.04rem; transition: padding .3s ease, color .3s ease; }
-.more a::after { content: "↗"; color: var(--muted); }
-.more a:hover { color: var(--wine); padding-left: 8px; }
 
 /* ---------- education ---------- */
 .edu ol { list-style: none; margin: 0; padding: 0; }
@@ -299,8 +292,6 @@ a.cover-btn { text-decoration: none; color: inherit; }
   .covers { grid-template-columns: minmax(0, 1fr); }
   .cover-meta { grid-template-columns: auto minmax(0, 1fr); }
   .cover-meta .label { grid-column: 2; text-align: left; }
-  .more { grid-template-columns: minmax(0, 1fr); }
-  .more ul { columns: 1; }
   .edu li { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .contact-row { grid-template-columns: minmax(0, 1fr); }
   .rows { grid-template-columns: minmax(0, 1fr); }
@@ -549,16 +540,6 @@ a.cover-btn { text-decoration: none; color: inherit; }
           <span class="cover-meta"><span class="n">06</span><h3><em>Bazaar</em></h3><span class="label">Retail concept</span><p>Concept retail store designed at the Savannah College of Art and Design.</p></span>
         </button></li>
       </ul>
-    <div class="more">
-      <h3>More projects</h3>
-      <ul>
-          <li><a href="https://simarrnagi21.wixsite.com/my-site/portfolio-collections/my-portfolio/professional-photography-portfolio" target="_blank" rel="noopener">Bazaar Store Concept</a></li>
-          <li><a href="https://simarrnagi21.wixsite.com/my-site/portfolio-collections/my-portfolio/versace-trend-forecast-fw-2026" target="_blank" rel="noopener">Versace Trend Forecast</a></li>
-          <li><a href="https://simarrnagi21.wixsite.com/my-site/portfolio-collections/my-portfolio/brand-identity-redesign" target="_blank" rel="noopener">Brand Redesigning</a></li>
-          <li><a href="https://simarrnagi21.wixsite.com/my-site/portfolio-collections/my-portfolio/digital-lookbook" target="_blank" rel="noopener">Digital Lookbook</a></li>
-          <li><a href="https://simarrnagi21.wixsite.com/my-site/portfolio-collections/my-portfolio/reinvention-of-la-perla" target="_blank" rel="noopener">Re-invention of La Perla</a></li>
-        </ul>
-    </div>
   </div>
 </section>
 </div>
@@ -764,7 +745,6 @@ a.cover-btn { text-decoration: none; color: inherit; }
     tag('.bring-grid > li', 'sr-up', true);
     tag('.covers .cover-img', 'sr-ph', true);
     tag('.covers .cover-meta', 'sr-up', true);
-    tag('.more', 'sr-up');
     tag('.intro-photo .ph', 'sr-ph');
     tag('.intro-text > *', 'sr-up', true);
     tag('.values li', 'sr-up', true);
